@@ -1,0 +1,82 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# compiled extensions
+*.so
+
+# distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter / experiments
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Private datasets (IMPORTANT)
+# =========================
+data/
+dataset/
+datasets/
+private_data/
+assets_private/
+
+# =========================
+# Model / large files
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+# =========================
+# Logs / cache
+# =========================
+*.log
+.cache/
+tmp/
+temp/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Mac / Linux misc
+# =========================
+*.swp
